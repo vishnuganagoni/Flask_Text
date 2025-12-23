@@ -12,7 +12,7 @@ app = Flask(__name__)
 CORS(app)
 
 # Read Mongo URI from environment; fall back to local MongoDB for dev
-MONGO_URI = os.environ.get("MONGO_URI", "mongodb://localhost:27017")
+MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://VishnuGanagoni:6U5DyXEocEyvJsvA@cluster0.tcf110f.mongodb.net/?appName=Cluster0")
 
 try:
     client = MongoClient(MONGO_URI, serverSelectionTimeoutMS=2000)
